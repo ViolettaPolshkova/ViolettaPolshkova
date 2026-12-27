@@ -1,4 +1,4 @@
-<img src="header.svg" alt="Виолa, backend-разработчик" width="100%">
+<img src="banner.svg" alt="Виолa, backend-разработчик" width="100%">
 
 ### Привет! 👋
 
